@@ -1,0 +1,7 @@
+.env
+historical_data/
+Documentation/
+# Ignore all files in the Scripts directory
+Scripts/
+__pycache__/
+.env

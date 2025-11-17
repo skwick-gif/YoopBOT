@@ -1,0 +1,16 @@
+# Python 3.10+
+torch[cuda]>=2.0.0  # With CUDA support for GPU acceleration
+stable-baselines3[extra]>=2.2.1
+numpy>=1.23.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+yfinance>=0.2.36 # For initial data collection and fundamentals
+requests
+beautifulsoup4 # If needed for LLM/sentiment
+jpype1 # For Python-Java integration
+python-dotenv # For loading environment variables from .env file
+sqlalchemy # For database storage of historical data
+optuna # For hyperparameter tuning (SAC and reward function)
+streamlit # For web UI dashboard
+plotly # For interactive charts
+deap # For genetic algorithm optimization

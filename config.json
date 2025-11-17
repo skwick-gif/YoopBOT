@@ -1,0 +1,29 @@
+{
+    "ibkr": {
+        "host": "127.0.0.1",
+        "port": 7497,
+        "client_id": 1,
+        "paper_trading": true
+    },
+    "data": {
+        "symbols": ["SPY", "QQQ"],
+        "timeframe": "5min",
+        "historical_duration": "1 M"
+    },
+    "hard_stop_loss": 0.02,
+    "hard_take_profit": 0.01,
+    "max_allowed_drawdown": 0.05,
+    "terminal_drawdown_penalty": -1.0,
+    "lambda1": 1.0,
+    "lambda2": 1.0,
+    "lambda3": 0.5,
+    "lambda4": 0.1,
+    "asset_type": "stock",
+    "symbol": "SPY",
+    "trading_hours": "market",
+    "fee_model": "stock",
+    "normalization": {
+        "mean": [],
+        "std": []
+    }
+}
